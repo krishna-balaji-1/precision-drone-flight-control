@@ -1,5 +1,8 @@
 #  PX4 PID Tuning & Autonomous Precision Landing
 
+🏆 **Top Performer, Precision Drone Flight Control and Landing**, Aeromodelling Club, IIT Guwahati ([announcement](https://www.instagram.com/p/DcqR_CNmO1q/))
+
+
 A complete PX4 SITL project demonstrating PID tuning, stable autonomous flight, and precision landing using MAVSDK in a custom Gazebo simulation environment.
 
 ![PX4](https://img.shields.io/badge/PX4-Autopilot-005571?style=for-the-badge)
