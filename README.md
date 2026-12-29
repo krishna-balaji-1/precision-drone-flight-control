@@ -110,7 +110,7 @@ The landing routine uses continuous position feedback to determine when the targ
 ### Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/px4-pid-autonomous-landing.git
+git clone https://github.com/krishna-balaji-1/px4-pid-autonomous-landing.git
 cd px4-pid-autonomous-landing
 ```
 
